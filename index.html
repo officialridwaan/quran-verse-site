@@ -1,0 +1,128 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quran Verse Everyday</title>
+    <style type="text/css">
+      html {
+        background-color: #f5f0e6; /* soft beige background */
+        height: 100%;
+        margin: 0;
+        padding: 0;
+      }
+
+      body {
+        margin: 0;
+        padding: 0;
+        height: 100%;
+        font-family: "Segoe UI", sans-serif;
+      }
+
+      #quran-text-container {
+        margin: 0 auto;
+        padding: 0px 30px;
+        text-align: center;
+        position: absolute;
+        top: 40%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        font-size: 28px;
+        line-height: 40px;
+        color: #046307; /* emerald green */
+        font-weight: 400;
+        max-width: 800px;
+      }
+
+      #quranArabic {
+        font-size: 32px;
+        font-weight: 500;
+        direction: rtl; /* right-to-left for Arabic */
+      }
+
+      #quranEnglish {
+        padding-top: 20px;
+        font-size: 24px;
+        font-weight: 400;
+      }
+
+      #quranChapter {
+        padding-top: 30px;
+        font-size: 20px;
+        font-weight: 700;
+        color: #064b2d;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div id="quran-text-container">
+      <div id="quranArabic">إِنَّ اللَّهَ مَعَ الصَّابِرِينَ</div>
+      <div id="quranEnglish">Indeed, Allah is with those who are patient.</div>
+      <div id="quranChapter">-- Surah Al-Baqarah 2:153</div>
+    </div>
+
+    <script>
+      // Quran verses with Arabic + English
+      const quranVerses = [
+        {
+          arabic: "إِنَّ اللَّهَ مَعَ الصَّابِرِينَ",
+          english: "Indeed, Allah is with those who are patient.",
+          ref: "Surah Al-Baqarah 2:153",
+        },
+        {
+          arabic: "فَاذْكُرُونِي أَذْكُرْكُمْ",
+          english: "So remember Me; I will remember you.",
+          ref: "Surah Al-Baqarah 2:152",
+        },
+        {
+          arabic: "وَوَجَدَكَ ضَالًّا فَهَدَىٰ",
+          english: "And He found you lost and guided you.",
+          ref: "Surah Ad-Duhaa 93:7",
+        },
+        {
+          arabic: "فَإِنَّ مَعَ الْعُسْرِ يُسْرًا",
+          english: "Verily, with hardship comes ease.",
+          ref: "Surah Ash-Sharh 94:6",
+        },
+        {
+          arabic: "لَا يُكَلِّفُ اللَّهُ نَفْسًا إِلَّا وُسْعَهَا",
+          english: "Indeed, Allah does not burden a soul beyond that it can bear.",
+          ref: "Surah Al-Baqarah 2:286",
+        },
+        {
+          arabic: "خَلَقَكُم مِّن نَّفْسٍ وَاحِدَةٍ فَجَعَلَ مِنْهَا زَوْجَهَا",
+          english: "He created you from a single soul, then made from it its mate.",
+          ref: "Surah Az-Zumar 39:6",
+        },
+        {
+          arabic: "وَمَن يَتَوَكَّلْ عَلَى اللَّهِ فَهُوَ حَسْبُهُ",
+          english: "And whoever puts his trust in Allah, then He will suffice him.",
+          ref: "Surah At-Talaq 65:3",
+        },
+        {
+          arabic: "وَقَالَ رَبُّكُمْ ادْعُونِي أَسْتَجِبْ لَكُمْ",
+          english: "Call upon Me; I will respond to you.",
+          ref: "Surah Ghafir 40:60",
+        },
+        {
+          arabic: "وَلَقَدْ يَسَّرْنَا الْقُرْآنَ لِلذِّكْرِ",
+          english: "And We have certainly made the Quran easy to remember, so is there any who will remember?",
+          ref: "Surah Al-Qamar 54:17",
+        },
+        {
+          arabic: "وَلَمْ يَضِلُّوكَ رَبُّكَ وَلَمْ يَكْرَهْكَ",
+          english: "Your Lord has not forsaken you, nor has He detested you.",
+          ref: "Surah Ad-Duhaa 93:3",
+        },
+      ];
+
+      // Pick a random verse
+      const randomVerse =
+        quranVerses[Math.floor(Math.random() * quranVerses.length)];
+
+      document.getElementById("quranArabic").textContent = randomVerse.arabic;
+      document.getElementById("quranEnglish").textContent = randomVerse.english;
+      document.getElementById("quranChapter").textContent = `-- ${randomVerse.ref}`;
+    </script>
+  </body>
+</html>
